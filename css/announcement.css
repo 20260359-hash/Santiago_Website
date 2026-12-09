@@ -1,0 +1,260 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.announcement-page {
+    background-color: #1B365D;
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+/* HEADER */
+
+.announcement-header {
+    width: 100%;
+    padding: 0;
+    margin: 0;
+    background: none;
+    border: none;
+}
+
+/* NAVIGATION */
+
+.announcement-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 5%;
+    min-height: 63px;
+    background-color: #142B45;
+    border-bottom: 2px solid #FFA31A;
+}
+
+.announcement-logo {
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.announcement-logo span {
+    color: #FFA31A;
+}
+
+.announcement-nav-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.announcement-nav-links a {
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.announcement-nav-links a:hover {
+    color: #FFA31A;
+}
+
+/* HERO SECTION */
+
+.announcement-hero {
+    min-height: 174px;
+    padding: 45px 20px 25px;
+    background-color: #1B365D;
+    text-align: center;
+}
+
+.announcement-tagline {
+    width: 260px;
+    margin: 0 auto 25px;
+    padding: 8px;
+    border: 2px solid #829BB9;
+    border-radius: 8px;
+    background-color: rgba(255, 255, 255, 0.08);
+    color: white;
+    font-size: 16px;
+}
+
+.announcement-hero h1 {
+    color: white;
+    font-size: 32px;
+    margin: 0;
+}
+
+.announcement-hero h1 span {
+    color: #FFA31A;
+}
+
+/* MAIN CONTENT */
+
+.announcement-content {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.announcement-content h2 {
+    font-size: 35px;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.announcement-content h2 span {
+    color: #FFA31A;
+}
+
+.announcement-subtitle {
+    color: #E0E0E0;
+    font-size: 17px;
+    margin-bottom: 40px;
+}
+
+/* ANNOUNCEMENT CARDS */
+
+.announcement-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.announcement-card {
+    background-color: #274C77;
+    border: 2px solid #477DAA;
+    border-radius: 15px;
+    padding: 25px;
+    text-align: left;
+    box-shadow: 5px 5px black;
+    transition: 0.3s;
+}
+
+.announcement-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 7px 9px black;
+}
+
+.announcement-card h3 {
+    color: #FFA31A;
+    font-size: 21px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.announcement-card p {
+    color: white;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* ANNOUNCEMENT LABELS */
+
+.announcement-label {
+    display: inline-block;
+    padding: 7px 13px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.important {
+    background-color: #FFD166;
+    color: #333;
+}
+
+.update {
+    background-color: #90D5FF;
+    color: #123456;
+}
+
+.reminder {
+    background-color: #C4A7FF;
+    color: #30204D;
+}
+
+/* ANNOUNCEMENT DATE */
+
+.announcement-date {
+    border-top: 1px solid #6685A5;
+    padding-top: 15px;
+    margin-top: 20px;
+    font-size: 13px;
+    color: #DDDDDD;
+}
+
+/* FOOTER */
+
+.about-footer {
+    background-color: #142c49;
+    padding: 25px;
+    text-align: center;
+    border-top: 3px solid #FFA31A;
+}
+
+.about-footer p {
+    margin: 8px;
+    color: white;
+}
+
+/* TABLET DESIGN */
+
+@media screen and (max-width: 900px) {
+    .announcement-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* MOBILE DESIGN */
+
+@media screen and (max-width: 600px) {
+
+    .announcement-nav {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .announcement-logo {
+        font-size: 27px;
+    }
+
+    .announcement-nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .announcement-nav-links a {
+        font-size: 13px;
+    }
+
+    .announcement-hero {
+        min-height: 174px;
+        padding: 35px 15px;
+    }
+
+    .announcement-hero h1 {
+        font-size: 27px;
+    }
+
+    .announcement-content {
+        padding: 40px 15px;
+    }
+
+    .announcement-content h2 {
+        font-size: 27px;
+    }
+
+    .announcement-container {
+        grid-template-columns: 1fr;
+    }
+
+    .announcement-card {
+        padding: 20px;
+    }
+}

@@ -1,0 +1,389 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.study-page {
+    background-color: #1B365D;
+    font-family: Arial, sans-serif;
+    color: white;
+    text-align: center;
+}
+
+/* HEADER */
+
+.study-tips-header {
+    background-color: #1B365D;
+    text-align: center;
+    padding: 20px 20px 30px;
+    min-height: 227px;
+    border-bottom: 2px solid #FFA31A;
+}
+
+.study-tips-header h1 {
+    font-size: 55px;
+    margin: 0;
+    color: white;
+    letter-spacing: 2px;
+}
+
+.study-tips-header h1 span {
+    color: #FFA31A;
+}
+
+.study-tips-tagline {
+    width: 220px;
+    margin: 0 auto;
+    padding: 3px;
+    border: 2px solid rgba(255,255,255,0.4);
+    border-radius: 8px;
+    background-color: rgba(255,255,255,0.1);
+    color: white;
+    font-size: 15px;
+}
+
+.study-tips-welcome {
+    margin-top: 15px;
+    color: white;
+    font-size: 16px;
+}
+
+.study-tips-header .home-btn {
+    display: inline-block;
+    margin-top: 10px;
+    background-color: #2196E8;
+    color: black;
+    padding: 12px 18px;
+    border: 1px solid black;
+    border-radius: 10px;
+    box-shadow: 5px 5px black;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.study-tips-header .home-btn:hover {
+    background-color: #FFA31A;
+    transform: translateY(-3px);
+}
+
+/* INTRODUCTION */
+
+.intro-section {
+    padding: 60px 20px 35px;
+    text-align: center;
+}
+
+.intro-section h2 {
+    font-size: 35px;
+    color: white;
+    margin-bottom: 25px;
+}
+
+.intro-section h2 span {
+    color: #FFA31A;
+}
+
+.intro-section p {
+    max-width: 700px;
+    margin: auto;
+    color: #E0E0E0;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* CATEGORY SECTION */
+
+.category-section {
+    padding: 45px 20px 60px;
+    text-align: center;
+}
+
+.category-section h2 {
+    font-size: 30px;
+    color: white;
+    margin-bottom: 30px;
+}
+
+.category-section h2 span {
+    color: #FFA31A;
+}
+
+.category-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.category-card {
+    display: block;
+    background-color: #274C77;
+    border: 2px solid #477DAA;
+    border-radius: 15px;
+    padding: 30px 20px;
+    text-decoration: none;
+    color: white;
+    box-shadow: 5px 5px black;
+    transition: 0.3s;
+}
+
+.category-card:hover {
+    transform: translateY(-7px);
+    border-color: #FFA31A;
+}
+
+.category-card h3 {
+    color: #FFA31A;
+    font-size: 18px;
+    margin-bottom: 18px;
+}
+
+.category-card p {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.category-card span {
+    color: #FFA31A;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+/* TIPS SECTIONS */
+
+.tips-section {
+    padding: 50px 20px;
+    scroll-margin-top: 20px;
+    border-top: 2px solid #477DAA;
+}
+
+.tips-section h2 {
+    font-size: 32px;
+    color: white;
+    margin-bottom: 15px;
+}
+
+.tips-section h2 span {
+    color: #FFA31A;
+}
+
+.section-subtitle {
+    color: #E0E0E0;
+    font-size: 16px;
+    margin-bottom: 35px;
+}
+
+/* TIPS CONTAINER */
+
+.tips-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* TIP CARDS */
+
+.tip-card {
+    background-color: #274C77;
+    border: 2px solid #477DAA;
+    border-radius: 15px;
+    padding: 25px;
+    text-align: left;
+    box-shadow: 5px 5px black;
+    transition: 0.3s;
+}
+
+.tip-card:hover {
+    transform: translateY(-6px);
+    border-color: #FFA31A;
+    box-shadow: 7px 9px black;
+}
+
+.tip-card h3 {
+    color: #FFA31A;
+    font-size: 19px;
+    margin-bottom: 15px;
+}
+
+.tip-card p {
+    color: white;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* EXAMPLE BOX */
+
+.example {
+    background-color: #1B365D;
+    border-left: 4px solid #FFA31A;
+    border-radius: 8px;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+.example strong {
+    display: block;
+    color: #FFA31A;
+    margin-bottom: 10px;
+}
+
+.example p {
+    font-size: 14px;
+    margin-bottom: 7px;
+}
+
+.example span {
+    display: block;
+    color: #FFA31A;
+    font-size: 13px;
+    font-weight: bold;
+    margin-top: 12px;
+    line-height: 1.5;
+}
+
+/* FINAL PRO TIP */
+
+.pro-tip {
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 35px 25px;
+    background-color: #274C77;
+    border: 2px solid #477DAA;
+    border-radius: 15px;
+    box-shadow: 5px 5px black;
+}
+
+.pro-tip h2 {
+    color: #FFA31A;
+    font-size: 27px;
+    margin-bottom: 20px;
+}
+
+.pro-tip p {
+    color: white;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.pro-tip h3 {
+    color: #FFA31A;
+    font-size: 19px;
+}
+
+/* FOOTER */
+
+.about-footer {
+    background-color: #142C49;
+    padding: 25px;
+    text-align: center;
+    border-top: 3px solid #FFA31A;
+}
+
+.about-footer p {
+    color: white;
+    margin: 8px;
+}
+
+/* TABLET DESIGN */
+
+@media screen and (max-width: 900px) {
+    .category-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .tips-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* MOBILE DESIGN */
+
+@media screen and (max-width: 600px) {
+    .study-tips-header {
+        padding: 20px 15px 30px;
+    }
+
+    .study-tips-header h1 {
+        font-size: 42px;
+    }
+
+    .study-tips-tagline {
+        width: 220px;
+    }
+
+    .study-tips-header .home-btn {
+        margin-top: 10px;
+    }
+
+    .intro-section h2 {
+        font-size: 27px;
+    }
+
+    .category-section h2,
+    .tips-section h2 {
+        font-size: 26px;
+    }
+
+    .category-container {
+        grid-template-columns: 1fr;
+        max-width: 350px;
+    }
+
+    .tips-container {
+        grid-template-columns: 1fr;
+        max-width: 400px;
+    }
+
+    .tip-card {
+        padding: 20px;
+    }
+
+    .pro-tip {
+        margin: 30px 15px;
+        padding: 25px 20px;
+    }
+
+    .pro-tip h2 {
+        font-size: 23px;
+    }
+
+    .pro-tip h3 {
+        font-size: 17px;
+    }
+}
+#backToTop {
+    display: none;
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 50px;
+    height: 50px;
+    border: 2px solid black;
+    border-radius: 50%;
+    background-color: #FFA31A;
+    color: #142944;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 4px 4px black;
+    z-index: 9999;
+    transition: 0.3s ease;
+}
+
+#backToTop:hover {
+    background-color: white;
+    transform: translateY(-5px);
+}
