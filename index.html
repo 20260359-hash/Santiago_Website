@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduHub</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- STICKY HEADER -->
+    <header class="main-header">
+
+        <a href="index.html" class="logo">
+            Edu<span>Hub</span>
+        </a>
+
+        <nav class="navbar">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+           <a href="faqs.html" class=>FAQs</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+
+    </header>
+
+    <!-- WELCOME SECTION -->
+    <section class="welcome-section">
+
+        <p class="tagline">Learn. Plan. Achieve.</p>
+
+        <h2>Welcome to <span>EduHub!</span></h2>
+
+        <p>
+            Your journey to knowledge starts here.
+            Explore learning opportunities, discover
+            helpful information, and take the next step
+            toward achieving your goals.
+        </p>
+
+    </section>
+
+
+    <!-- VIDEO SECTION -->
+    <section class="video-section">
+
+        <h2>Discover the Power of Learning</h2>
+
+        <p>
+            Get inspired, explore new ideas, and discover
+            the endless possibilities of education.
+        </p>
+
+        <div class="video-container">
+
+            <video controls playsinline preload="metadata">
+
+                <source src="assets/education-montage.mp4" type="video/mp4">
+
+                Your browser does not support HTML videos.
+
+            </video>
+
+        </div>
+
+        <p class="video-caption">
+            Learn Today. Lead Tomorrow. Achieve Forever.
+        </p>
+
+    </section>
+
+
+    <!-- FEATURES SECTION -->
+    <section class="features">
+
+        <h2>Why Choose EduHub?</h2>
+
+        <div class="feature-container">
+
+            <div class="feature-card">
+                <h3>📚 Learn</h3>
+                <p>Discover useful knowledge and resources.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>💡 Grow</h3>
+                <p>Build better study habits and skills.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>🏆 Achieve</h3>
+                <p>Work toward your academic goals.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- QUOTE SECTION -->
+    <section class="quote-section">
+
+        <h2>"Learning never exhausts the mind."</h2>
+
+        <p>Keep learning. Keep growing. Keep achieving.</p>
+
+    </section>
+
+
+    <!-- IMPROVED FOOTER -->
+    <footer class="main-footer">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+
+                <h2>Edu<span>Hub</span></h2>
+
+                <p>Learn. Plan. Achieve.</p>
+
+                <p>Your gateway to learning and success!</p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="faqs.html">FAQs</a>
+                <a href="contact.html">Contact Us</a>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>Explore</h3>
+
+                <a href="#welcome">Welcome</a>
+                <a href="#video">Learning Video</a>
+                <a href="#features">Why Choose EduHub?</a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>© 2026 EduHub. All Rights Reserved.</p>
+
+            <p>Learn. Plan. Achieve.</p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- BACK TO TOP BUTTON -->
+    <button id="backToTop" title="Back to Top">
+        ↑
+    </button>
+
+
+    <script>
+
+        const backToTop = document.getElementById("backToTop");
+
+        window.addEventListener("scroll", function() {
+
+            if (window.scrollY > 300) {
+                backToTop.style.display = "block";
+            } else {
+                backToTop.style.display = "none";
+            }
+
+        });
+
+        backToTop.addEventListener("click", function() {
+
+            window.scrollTo({
+                top: 0,
+                behavior: "smooth"
+            });
+
+        });
+
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQs | EduHub</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="faq-page">
+
+    <header class="faq-header">
+        <nav class="faq-nav">
+            <h1 class="faq-logo">Edu<span>Hub</span></h1>
+
+            <div class="faq-nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="faqs.html" class="active">FAQs</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+        </nav>
+
+        <div class="faq-hero">
+            <h2>Frequently Asked Questions</h2>
+            <p class="faq-tagline">Find answers to your questions about EduHub.</p>
+        </div>
+    </header>
+
+    <main class="faq-content">
+
+        <div class="faq-image">
+            <img src="assets/image.jpg">
+        </div>
+
+        <section class="faq-category">
+            <h2>About EduHub</h2>
+
+            <details class="faq-item">
+                <summary>What is EduHub?</summary>
+                <p>EduHub is an educational platform designed to help students access useful learning resources, stay updated with announcements, and improve their study habits.</p>
+            </details>
+
+            <details class="faq-item">
+                <summary>What is the purpose of EduHub?</summary>
+                <p>Our purpose is to make learning easier and more accessible by providing students with helpful educational information and resources.</p>
+            </details>
+
+            <details class="faq-item">
+                <summary>Who can use EduHub?</summary>
+                <p>EduHub is designed for students and anyone who wants to learn, improve their knowledge, and develop better study habits.</p>
+            </details>
+        </section>
+
+        <section class="faq-category">
+            <h2>Learning Resources</h2>
+
+            <details class="faq-item">
+                <summary>What learning resources are available?</summary>
+                <p>EduHub provides learning materials and information for different subjects, including Mathematics, Science, English, History, and Computer Studies.</p>
+            </details>
+
+            <details class="faq-item">
+                <summary>Are the learning resources free?</summary>
+                <p>Yes! The resources available on EduHub can be accessed for free.</p>
+            </details>
+        </section>
+
+        <section class="faq-category">
+            <h2>Study Tips</h2>
+
+            <details class="faq-item">
+                <summary>Does EduHub provide study tips?</summary>
+                <p>Yes! EduHub offers helpful study tips and techniques to help students manage their time, stay organized, and improve their learning habits.</p>
+            </details>
+
+            <details class="faq-item">
+                <summary>How can I become more productive when studying?</summary>
+                <p>You can become more productive by creating a study schedule, setting realistic goals, taking regular breaks, and avoiding distractions.</p>
+            </details>
+        </section>
+
+        <section class="faq-category">
+            <h2>Announcements and Updates</h2>
+
+            <details class="faq-item">
+                <summary>Where can I find announcements?</summary>
+                <p>You can visit the Announcements section to view important updates and information posted on EduHub.</p>
+            </details>
+
+            <details class="faq-item">
+                <summary>How often are announcements updated?</summary>
+                <p>Announcements are updated whenever new information or important reminders are available.</p>
+            </details>
+        </section>
+
+        <section class="faq-contact">
+            <h2>Still Have Questions?</h2>
+            <p>If you need more information, feel free to visit our Contact Us page.</p>
+            <a href="contact.html" class="contact-btn">Contact Us</a>
+        </section>
+
+    </main>
+
+    <footer class="faq-footer">
+        <p>&copy; 2026 EduHub. All Rights Reserved.</p>
+    </footer>
+
+    <button id="backToTop" title="Back to Top">↑</button>
+
+    <script>
+        const backToTop = document.getElementById("backToTop");
+
+        window.addEventListener("scroll", function () {
+            if (window.scrollY > 200) {
+                backToTop.style.display = "flex";
+            } else {
+                backToTop.style.display = "none";
+            }
+        });
+
+        backToTop.addEventListener("click", function () {
+            window.scrollTo({
+                top: 0,
+                behavior: "smooth"
+            });
+        });
+    </script>
+
+</body>
+</html>

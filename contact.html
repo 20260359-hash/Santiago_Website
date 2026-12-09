@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | EduHub</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="contact-page">
+
+    <header class="faq-header">
+        <nav class="faq-nav">
+            <h1 class="faq-logo">Edu<span>Hub</span></h1>
+
+            <div class="faq-nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="faqs.html">FAQs</a>
+                <a href="contact.html" class="active">Contact Us</a>
+            </div>
+        </nav>
+
+        <div class="faq-hero">
+            <h2>Contact Us</h2>
+            <p class="faq-tagline">We'd love to hear from you!</p>
+        </div>
+    </header>
+
+    <main class="contact-content">
+
+        <section class="contact-intro">
+            <h2>Get in Touch</h2>
+            <p>
+                Have questions, suggestions, or feedback?
+                Feel free to reach out to us. We are happy to hear from you!
+            </p>
+        </section>
+
+        <div class="contact-image">
+            <img src="assets/contacts.jpg" alt="EduHub customer support and communication">
+        </div>
+
+        <section class="contact-container">
+
+            <div class="contact-info">
+                <h2>Contact Information</h2>
+
+                <div class="contact-card">
+                    <h3>Email</h3>
+                    <p>eduhub@example.com</p>
+                </div>
+
+                <div class="contact-card">
+                    <h3>Website</h3>
+                    <p>EduHub Educational Platform</p>
+                </div>
+
+                <div class="contact-card">
+                    <h3>Message</h3>
+                    <p>Send us your questions and suggestions through the contact form.</p>
+                </div>
+            </div>
+
+            <div class="contact-form-section">
+                <h2>Send Us a Message</h2>
+
+                <form class="contact-form" action="#" method="post">
+
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" name="name"
+                        placeholder="Enter your name" required>
+
+                    <label for="email">Your Email</label>
+                    <input type="email" id="email" name="email"
+                        placeholder="Enter your email" required>
+
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" name="subject"
+                        placeholder="Enter the subject" required>
+
+                    <label for="message">Your Message</label>
+                    <textarea id="message" name="message" rows="6"
+                        placeholder="Write your message here..." required></textarea>
+
+                    <button type="submit" class="send-btn">Send Message</button>
+
+                </form>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="faq-footer">
+        <p>&copy; 2026 EduHub. All Rights Reserved.</p>
+    </footer>
+
+    <button id="backToTop" title="Back to Top">↑</button>
+
+    <script>
+        const backToTop = document.getElementById("backToTop");
+
+        window.addEventListener("scroll", function () {
+            if (window.scrollY > 200) {
+                backToTop.style.display = "flex";
+            } else {
+                backToTop.style.display = "none";
+            }
+        });
+
+        backToTop.addEventListener("click", function () {
+            window.scrollTo({
+                top: 0,
+                behavior: "smooth"
+            });
+        });
+    </script>
+
+</body>
+</html>

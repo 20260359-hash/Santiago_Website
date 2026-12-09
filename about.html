@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | EduHub</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="about-page">
+
+    <header class="about-top-header">
+
+        <a href="index.html" class="about-logo">
+            Edu<span>Hub</span>
+        </a>
+
+        <nav class="about-nav">
+            <a href="index.html">Home</a>
+            <a href="about.html" class="active">About Us</a>
+            <a href="faqs.html">FAQs</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+
+    </header>
+
+    <section class="about-hero">
+
+        <p class="about-tagline">Learn. Plan. Achieve.</p>
+
+        <h1>About <span>EduHub!</span></h1>
+
+        <p>
+            Discover who we are and what we stand for.
+            Learn more about our mission, vision, and goals.
+        </p>
+
+    </section>
+
+   <main class="about-content">
+
+    <h2>About <span>Us</span></h2>
+    <p class="subtitle">Discover who we are and what we stand for.</p>
+
+    <div class="about-image">
+        <img src="assets/students.jpg">
+    </div>
+
+
+
+</main>
+            <h3>Welcome to EduHub!</h3>
+
+            <p>
+                EduHub is a learning platform designed to help
+                students access useful educational resources,
+                stay updated with announcements, and improve
+                their study habits.
+
+                Our goal is to make learning easier, more
+                accessible, and more enjoyable for everyone.
+            </p>
+
+        </section>
+
+        <section class="mission-vision">
+
+            <div class="info-card">
+                <h3>🎯 Our Mission</h3>
+
+                <p>
+                    To provide accessible, helpful, and engaging
+                    educational resources that support students
+                    in their academic journey.
+                </p>
+            </div>
+
+            <div class="info-card">
+                <h3>🌟 Our Vision</h3>
+
+                <p>
+                    To become a reliable learning hub where
+                    students can discover, learn, and achieve
+                    their goals.
+                </p>
+            </div>
+
+        </section>
+
+        <section class="offer-section">
+
+            <h2>What We <span>Offer</span></h2>
+
+            <div class="offer-container">
+
+                <div class="offer-card">
+                    <h3>📚 Learning Resources</h3>
+
+                    <p>
+                        Useful materials to support your studies.
+                    </p>
+
+                    <a href="Learning_Resources.html" class="home-btn">
+                        Access Resources
+                    </a>
+                </div>
+
+                <div class="offer-card">
+                    <h3>📢 Announcements</h3>
+
+                    <p>
+                        Stay informed about important updates.
+                    </p>
+
+                    <a href="announcement.html" class="home-btn">
+                        View Announcements
+                    </a>
+                </div>
+
+                <div class="offer-card">
+                    <h3>💡 Study Tips</h3>
+
+                    <p>
+                        Discover ways to improve your study habits.
+                    </p>
+
+                    <a href="study-tips.html" class="home-btn">
+                        Explore Study Tips
+                    </a>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="about-footer">
+        <p>© 2026 EduHub. All Rights Reserved.</p>
+        <p>Learn. Plan. Achieve.</p>
+    </footer>
+
+    <button id="backToTop" title="Back to Top">↑</button>
+
+    <script>
+        const btn = document.getElementById("backToTop");
+
+        window.addEventListener("scroll", function() {
+            btn.style.display = window.scrollY > 200 ? "block" : "none";
+        });
+
+        btn.addEventListener("click", function() {
+            window.scrollTo({
+                top: 0,
+                behavior: "smooth"
+            });
+        });
+    </script>
+
+</body>
+</html>
